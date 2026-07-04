@@ -32,7 +32,8 @@ body {
 
 .site-header {
     display: flex;
-    align-items: flex-start;
+    flex-direction: column;
+    align-items: center;
     gap: 40px;
     width: 90%;
     margin: 30px auto;
@@ -58,7 +59,7 @@ body {
 }
 
 .hero-content {
-    flex: 1;
+    flex: 1;   
 }
 
 .hero-content h2 {
@@ -235,3 +236,36 @@ footer {
     right: 0;
     transition: all 300ms ease;
 }
+
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-bar {
+        flex-direction: column;
+        height: auto;
+        gap: 24px;
+    }
+
+    .content-area {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #results {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+
+    #movie-details {
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+
