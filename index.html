@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horror Index</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Lato:wght@400;700&family=Lobster+Two:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <img
+            class="logo-image"
+            src="assets/Horror-checklist.png"
+            alt="Horror Checklist">
+
+        <div class="header-content">
+            <h1><span class="bloodred">Horror</span> Index</h1>
+            <h2>Welcome to the Horror Index</h2>
+            <p>
+            Discover the <span class="bloodred">scariest</span>
+            movies and TV series.
+            </p>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Search by Movie or TV Series...">
+                <button class="button">Search</button>
+                <button class="sort-btn">Sort: Oldest ↓</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-area">
+        <div id="results"></div>
+
+        <div id="movie-details">
+            <h2>Select a movie</h2>
+            <p>Click a movie card to see its details.</p>
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="footer__row">
+                <figure>
+                    <img class="footer__logo--img" src="./assets/OrionH Coding Logo.png" alt="">
+                </figure>
+                <div class="footer__social--list">
+                    <a href="https://github.com/OrionH-byte" target="blank" class="footer__social--link click 
+                        link__hover-effect
+                        link__hover-effect--black">
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/orion-heldibridle-36938923a/" target="blank" class="footer__social--link click
+                        link__hover-effect
+                        link__hover-effect--black">
+                        LinkedIn
+                    </a>
+                    <a href="#" onclick="toggleModal()" class="footer__social--link click
+                        link__hover-effect
+                        link__hover-effect--black">
+                        Contact
+                    </a>
+                    <a href="./assets/ORION-RENEE HELDIBRIDLE_ (1).pdf" target="blank" class="footer__social--link click
+                        link__hover-effect
+                        link__hover-effect--black">
+                        Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
